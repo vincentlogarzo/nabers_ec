@@ -1,0 +1,6 @@
+pyproject.toml
+nabers_embodied_carbon.egg-info/PKG-INFO
+nabers_embodied_carbon.egg-info/SOURCES.txt
+nabers_embodied_carbon.egg-info/dependency_links.txt
+nabers_embodied_carbon.egg-info/requires.txt
+nabers_embodied_carbon.egg-info/top_level.txt

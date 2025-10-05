@@ -1,0 +1,12 @@
+Metadata-Version: 2.4
+Name: nabers-embodied-carbon
+Version: 0.1.0
+Summary: NABERS star rating vs emissions intensity calculator and visualization tool
+Requires-Python: >=3.8
+Requires-Dist: pandas>=1.3.0
+Requires-Dist: numpy>=1.21.0
+Requires-Dist: plotly>=5.0.0
+Provides-Extra: dev
+Requires-Dist: pytest>=7.0.0; extra == "dev"
+Requires-Dist: black>=22.0.0; extra == "dev"
+Requires-Dist: isort>=5.0.0; extra == "dev"
